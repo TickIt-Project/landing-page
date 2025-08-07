@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+    --color-cyan: #D1FFFA;
+    --color-nightblue: #202C38;
+    --color-grayblue: #536C7C;
+    --color-lightblue: #A2B5C0;
+    --color-contrastblue: #2A537D;
+    --color-contrastcyan: #BEDFFF;
+
+    --font-unbounded: "Unbounded", sans-serif;
+    --font-roboto-mono: "Roboto Mono", monospace;
+}
+
+.card {
+    box-sizing: border-box;
+    width: 250px;
+    height: 350px;
+    background: var(--color-nightblue);
+    box-shadow: 12px 17px 51px rgba(0, 0, 0, 0.22);
+    backdrop-filter: blur(6px);
+    border-radius: 17px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    font-weight: bolder;
+    color: black;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+  }
+  
+  .card:active {
+    transform: scale(0.95) rotateZ(1.7deg);
+  }
+
+  .card1 {
+    width: 190px;
+    height: 120px;
+    transition: all .5s;
+    box-shadow: 15px 15px 30px rgba(25, 25, 25, 0.11),
+               -15px -15px 30px rgba(60, 60, 60, 0.082);
+    text-align: center;
+    overflow: hidden;
+    transform: scale(1.50);
+  }
+  
+  .card1:hover {
+    height: 260px;
+  }
+  
+  .card1 .header {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-nightblue);
+    margin-bottom: 16px;
+  }
+  
+  .card1 .header .img-box {
+    width: 50px;
+  }
+  
+  .card1 .header .title {
+    font-size: 1em;
+    letter-spacing: .1em;
+    font-weight: 900;
+    text-transform: uppercase;
+    padding: 4px 0 14px 0;
+    transition: all .5s;
+    color: white;
+  }
+  
+  
+  .card1 .content {
+    display: block;
+    text-align: left;
+    color: #212121;
+    margin: 0 18px;
+  }
+  
+  .card1 .content p {
+    transition: all .5s;
+    font-size: .8em;
+    margin-bottom: 8px;
+    font-family: var(--font-roboto-mono);
+  }
+  
+  
+  html {
+    scroll-behavior: smooth;
+  }

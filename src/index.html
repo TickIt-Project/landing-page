@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="./output.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+
+    <title>TickIT</title>
+</head>
+<body class="bg-grayblue">
+
+
+    <nav class="w-full h-16 text-cyan flex items-center justify-between px-4 fixed top-0 z-50">
+        <div class="flex items-center">
+            <img src="assets/tickITLogo.svg" alt="logo" class="h-8 mr-2" />
+            <h1 class="text-xl font-unbounded font-bold" >TickIT</h1>
+        </div>
+        
+        <div class="buttons font-unbounded flex gap-4">
+            <a href="#contact">
+            <button class="text-cyan px-4 py-2 rounded-md hover:bg-nightblue transition-all duration-300" >Contact</button>
+            </a>
+        </div>
+
+    </nav>
+
+    <hero class="w-full h-screen flex items-center justify-center">
+
+        <div class="w-1/2 h-full p-25 pt-0 flex flex-wrap content-center gap-6">
+            <h1 class="text-cyan text-6xl font-unbounded font-bold leading-20 w-full">Bridge the gap between employees and IT</h1>
+            <p class="text-cyan text-1xl font-roboto-mono">Empower your company to report and track tech issues in real time — so your IT team can focus on solving, not chasing.</p>
+            <button class="text-cyan text-2xl bg-nightblue shadow-nightblue shadow-md px-8 py-4 rounded-md font-unbounded font-semibold hover:bg-white hover:text-nightblue transition-all duration-300">Get Started</button>
+        </div>
+
+        <div class="w-1/2 h-full bg-grayblue">
+            <img src="assets/hero.webp" alt="Hero Image" class="w-screen h-full p-10 pt-0 rounded-lg">
+        </div>
+    </hero>
+
+    <div class="bg-lightblue w-full h-full p-10">
+        <h1 class="text-contrastblue text-5xl font-unbounded font-bold leading-20 w-full text-center">Key Features</h1>
+        <div class="w-full h-full p-25 gap-13 flex flex-wrap justify-center">
+            <div class="card flex flex-col  hover:-translate-y-4 hover:-rotate-3">
+                <div>
+                    <img src="assets/centralized.svg" alt="centralized svg image">
+                </div>
+                <div>
+                    <h2 class="text-contrastcyan text-lg font-unbounded font-semibold  pt-3 w-full">Centralized IT Dashboard</h2>
+                </div>
+                <p class="text-contrastcyan text-xs font-light font-roboto-mono w-full pt-5">Give IT teams a powerful panel to view, assign, and track all issue reports by priority</p>            </div>
+            <div class="card flex flex-col  hover:-translate-y-4 ">
+                <div>
+                    <img src="assets/reporting.svg" alt="centralized svg image">
+                </div>
+                <div>
+                    <h2 class="text-contrastcyan text-lg font-unbounded font-semibold pt-3 w-full">Issue Reporting for Employees</h2>
+                </div>
+                <p class="text-contrastcyan text-xs font-light font-roboto-mono w-full pt-5">Let employees easily report tech problems through a simple and intuitive form.</p>            </div>
+            <div class="card flex flex-col hover:-translate-y-4 hover:rotate-3">
+                <div>
+                    <img src="assets/self-assignment.svg" alt="centralized svg image">
+                </div>
+                <div>
+                    <h2 class="text-contrastcyan text-lg font-unbounded font-semibold pt-3 w-full">Self-assignment & Ticket</h2>
+                </div>
+                <p class="text-contrastcyan text-xs font-light font-roboto-mono w-full pt-5">IT members can claim reports, or escalate them to leads for better problem-solving.</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="bg-white h-full w-full p-20">
+        <h1 class="text-nightblue text-6xl font-unbounded font-bold leading-20 w-full">Work with your favorite tools</h1>
+        <div class="flex justify-center h-70 mt-30 gap-30">
+            <div class="card1">
+                <div class="header">
+                    <div class="img-box">
+                        <img src="assets/jira.svg" alt="Jira Logo">
+                    </div>
+                    <span class="title">Jira
+                </span></div>
+            
+                <div class="content">
+                    <p>
+                        Create Jira tickets for better development process
+                    </p>
+                </div>
+            </div>
+            <div class="card1">
+                <div class="header">
+                    <div class="img-box">
+                        <img src="assets/slack.svg" alt="Jira Logo">
+                    </div>
+                    <span class="title">Slack
+                </span></div>
+            
+                <div class="content">
+                    <p>
+                        Instantly notify workspace members about issue report statuses
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-grayblue w-full h-150 ">
+        <div class="flex justify-center items-center h-full">
+        <div>
+            <h1 class="text-white text-6xl font-unbounded font-bold leading-20 w-full">Reduce downtime</h1>
+            <h1 class="text-white text-6xl font-unbounded font-bold leading-20 w-full">Improve IT response</h1>
+            <h1 class="text-white text-6xl font-unbounded font-bold leading-20 w-full">Track issue patterns</h1>   
+        </div>
+        <img src="assets/tickITLogo.svg" alt="TickIT Logo" class="h-100">
+    </div>
+    </section>
+
+    <section class="min-h-screen bg-[#1e2a31] flex items-center justify-center px-6" id="contact">
+        <div class="grid grid-cols-1 md:grid-cols-2 w-full max-w-6xl gap-12 items-start">
+          <!-- Footer Info -->
+          <div class="flex flex-col justify-between text-sm text-white space-y-6">
+            <div class="space-y-4">
+              <img src="assets/tickITLogo.svg" alt="TickIT Logo" class="w-24" />
+              <p>Copyright © 2025 TickIT<br>All rights reserved</p>
+            </div>
+            <a href="https://github.com" target="_blank" class="text-white hover:opacity-75">
+              <i class="fab fa-github text-2xl"></i>
+            </a>
+          </div>
+      
+          <!-- Contact Form -->
+          <div class="w-full max-w-xl">
+            <h1 class="text-4xl md:text-5xl font-bold text-center text-white leading-tight mb-10">
+              Want to know More?<br>
+              <span class="text-[#bcd3f9]">Send us Message!</span>
+            </h1>
+      
+            <form class="space-y-6">
+              <!-- Company -->
+              <div>
+                <label class="block text-white mb-1">Company Name</label>
+                <input type="text" placeholder="" class="w-full bg-transparent border-b border-gray-400 focus:outline-none focus:border-[#bcd3f9] text-white py-1" />
+              </div>
+      
+              <!-- Email -->
+              <div>
+                <label class="block text-white mb-1">Email</label>
+                <input type="email" placeholder="" class="w-full bg-transparent border-b border-gray-400 focus:outline-none focus:border-[#bcd3f9] text-white py-1" />
+              </div>
+      
+              <!-- Name -->
+              <div>
+                <label class="block text-white mb-1">Name</label>
+                <input type="text" placeholder="" class="w-full bg-transparent border-b border-gray-400 focus:outline-none focus:border-[#bcd3f9] text-white py-1" />
+              </div>
+      
+              <!-- Message -->
+              <div>
+                <label class="block text-white mb-1">Message</label>
+                <textarea placeholder="Write your message.." rows="3" class="w-full bg-transparent border-b border-gray-400 focus:outline-none focus:border-[#bcd3f9] text-white py-1 resize-none"></textarea>
+              </div>
+      
+              <!-- Submit Button -->
+              <button type="submit" class="w-full py-3 bg-[#97c8ff] text-[#1e2a31] font-bold text-lg rounded-lg hover:bg-[#7bb7f5] transition duration-300">
+                Contact Us
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    
+</body>
+</html>
